@@ -26,13 +26,7 @@ const App = () => {
       </form>
       </div>
 
-      {/* {form.map((itm)=>(
-        <div className='h-66 w-50 bg-gray-400'>
-          <h1>{itm.name}</h1>
-          <h1>{itm.age}</h1>
-          <h1>{itm.Password}</h1>
-        </div>
-      ))} */}
+     
        {submit && (
        <div className='mt-6 p-4 h-77 w-56  bg-gray-400 rounded'>
         <img  className='h-15 w-15 rounded-full' src={submit.image}></img>
